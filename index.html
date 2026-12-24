@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voces del Quito: el agua y el río desde el celular</title>
+  <meta name="description" content="Estrategia m-learning de Ciencias Naturales para grado sexto. Institución Educativa Agropecuaria Bernardino Becerra Rodríguez, Paimadó, Río Quito (Chocó).">
+  <meta name="theme-color" content="#1F4E79">
+  <style>
+    :root {
+      --azul: #1F4E79;
+      --verde: #2E7D5B;
+      --amarillo: #F6C343;
+      --texto: #12324F;
+      --suave: #3B5068;
+      --fondo: #F4F8FB;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.5;
+    }
+    header.barra {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--azul); color: #fff;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 18px;
+    }
+    header.barra strong { font-size: 1.05rem; }
+    nav.menu { display: flex; gap: 14px; flex-wrap: wrap; }
+    nav.menu a { color: #fff; text-decoration: none; font-size: .9rem; opacity: .9; }
+    .portada {
+      background: linear-gradient(160deg, var(--azul), var(--verde));
+      color: #fff; padding: 40px 22px 34px;
+    }
+    .portada h1 { font-size: 1.9rem; line-height: 1.15; margin: 0 0 10px; }
+    .portada p { margin: 0; color: #fff; opacity: .92; }
+    .boton {
+      display: block; text-align: center; text-decoration: none;
+      background: var(--amarillo); color: var(--texto);
+      font-weight: 700; border-radius: 12px; padding: 14px; margin-top: 20px;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 4px 0 20px; }
+    section.tarjeta {
+      background: #fff; margin: 16px 14px; border-radius: 16px; padding: 18px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+    }
+    .etiqueta {
+      display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .04em;
+      padding: 3px 10px; border-radius: 20px; background: #E3EEF7; color: var(--azul);
+      margin-bottom: 8px;
+    }
+    h2 { font-size: 1.25rem; margin: 0 0 6px; }
+    p { color: var(--suave); margin: 0 0 12px; }
+    img { width: 100%; height: auto; border-radius: 12px; display: block; }
+    .video { position: relative; padding-top: 56.25%; border-radius: 12px; overflow: hidden; background: #000; }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .enlace {
+      display: block; text-align: center; text-decoration: none;
+      border: 2px solid var(--azul); color: var(--azul);
+      border-radius: 10px; padding: 12px; font-weight: 700; margin-top: 12px;
+    }
+    .enlace:active, .boton:active { transform: scale(.98); }
+    .codigo { font-size: 1.1rem; text-align: center; font-weight: 700; margin-top: 10px; }
+    ul.pasos { padding-left: 20px; color: var(--suave); margin: 0; }
+    footer { background: var(--texto); color: #CFE3F5; padding: 20px; font-size: .82rem; text-align: center; }
+    @media (max-width: 519px) { nav.menu { display: none; } }
+    @media (min-width: 720px) {
+      .portada { padding: 60px 40px; }
+      .portada h1 { font-size: 2.4rem; }
+      .boton { display: inline-block; padding: 14px 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="barra">
+    <strong>Voces del Quito</strong>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#video">Video</a>
+      <a href="#lectura">Lectura</a>
+      <a href="#juego">Juego</a>
+      <a href="#evaluacion">Evaluación</a>
+    </nav>
+  </header>
+
+  <div class="portada">
+    <h1>El agua y el río desde el celular</h1>
+    <p>Ciencias Naturales y Educación Ambiental · grado 6.°<br>
+       Institución Educativa Agropecuaria Bernardino Becerra Rodríguez · Paimadó, Río Quito (Chocó)</p>
+    <a class="boton" href="#video">Empezar el recorrido</a>
+  </div>
+
+  <main>
+
+    <section class="tarjeta">
+      <span class="etiqueta">CÓMO USAR ESTE SITIO</span>
+      <h2>Aprende a tu ritmo, donde estés</h2>
+      <ul class="pasos">
+        <li>Sigue los cuatro pasos en orden: video, lectura, juego y evaluación.</li>
+        <li>Si tienes pocos datos, abre el sitio en el colegio y descarga la lectura para verla después.</li>
+        <li>Puedes volver a cada recurso todas las veces que quieras.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta" id="video">
+      <span class="etiqueta">PASO 1 · INTRODUCCIÓN</span>
+      <h2>Mira el video «El río que nos habla»</h2>
+      <p>En 2 minutos y medio descubre de dónde viene el agua del río Quito, qué es una cuenca y por qué el río tiene derechos.</p>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/nDZYxE9Sup4" title="El río que nos habla" loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <a class="enlace" href="https://youtu.be/nDZYxE9Sup4" target="_blank" rel="noopener">Abrir en YouTube</a>
+    </section>
+
+    <section class="tarjeta" id="lectura">
+      <span class="etiqueta">PASO 2 · CONCEPTUALIZACIÓN</span>
+      <h2>Lee: el agua que corre por nuestro territorio</h2>
+      <p>Dos páginas con ilustraciones sobre el ciclo del agua, la cuenca del Quito, los saberes de los mayores y cómo cuidar el río.</p>
+      <img src="img/ciclo_del_agua.jpg" alt="Ilustración del ciclo del agua en el territorio del río Quito" loading="lazy">
+      <a class="enlace" href="https://docs.google.com/document/d/1VMtC9MLfLFNlIiB_ZRDQhtPe271CtgwwpYvk0uUdhDM/edit?usp=sharing" target="_blank" rel="noopener">Abrir la lectura (Google Docs)</a>
+    </section>
+
+    <section class="tarjeta" id="juego">
+      <span class="etiqueta">PASO 3 · ACTIVIDAD INTERACTIVA</span>
+      <h2>Juega: lo que dicen los mayores y lo que explica la ciencia</h2>
+      <p>Une cada saber de la comunidad con su explicación científica. Puedes intentarlo las veces que quieras.</p>
+      <img src="img/saberes_del_rio.jpg" alt="Ilustración de la zotea, la atarraya y el agua achocolatada" loading="lazy">
+      <a class="enlace" href="https://es.educaplay.com/recursos-educativos/31907469-lo_que_dicen_los_mayores_y_lo_que_explica_la_ciencia.html" target="_blank" rel="noopener">Jugar en Educaplay</a>
+    </section>
+
+    <section class="tarjeta" id="evaluacion">
+      <span class="etiqueta">PASO 4 · EVALUACIÓN</span>
+      <h2>Demuestra lo que aprendiste</h2>
+      <p>Diez preguntas en Quizizz. Puedes activar la lectura en voz alta.</p>
+      <img src="img/cuenca_quito.jpg" alt="Esquema de la cuenca del río Quito y su unión con el río Atrato" loading="lazy">
+      <!-- Si el docente no logra abrir este enlace, cámbienlo por el enlace de "Compartir" o "Asignar" de Quizizz/Wayground -->
+      <a class="enlace" href="https://wayground.com/activity/admin/quiz/6b2d88e7d878da8617b6e15d" target="_blank" rel="noopener">Resolver el cuestionario</a>
+    </section>
+
+    <section class="tarjeta">
+      <span class="etiqueta">RETO PARA LA CASA</span>
+      <h2>¿Qué sabe tu familia del río?</h2>
+      <p>Pregúntale a alguien de tu familia qué sabe del río Quito que la escuela todavía no sabe. Graba una nota de voz de un minuto y compártela en el grupo de WhatsApp del curso.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Estrategia m-learning «Voces del Quito» · Yudith Palacios Palacios<br>
+    Maestría en Educación · Corporación Universitaria Iberoamericana · 2026
+  </footer>
+
+</body>
+</html>
